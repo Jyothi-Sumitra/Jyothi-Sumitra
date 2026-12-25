@@ -4,9 +4,8 @@
 
 ![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=58A6FF&width=650&lines=Building+Intelligent+Applications;Exploring+Generative+AI+%26+LLMs;Developing+AI+Agents+%26+RAG+Systems;Turning+Ideas+Into+Real-World+Solutions)
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Jyothi-Sumitra)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](YOUR_LINKEDIN_URL)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jyothi-sumitra-vaddi-208971356/)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jyothisumitravaddi@gmail.com)
 
 ---
 
@@ -63,8 +62,8 @@ My interests lie at the intersection of **AI Engineering, LLM Applications, Agen
 
 ## 🚀 Featured Projects
 
-### 01. AI PDF Assistant
-**RAG-Based Document Intelligence System**
+### 01. AI PDF Assistant 
+**RAG-Based Document Intelligence System** 🔗[Explore Repository](https://github.com/Jyothi-Sumitra/ai-pdf-asst-v3)
 
 An AI-powered document assistant that enables users to interact with PDF documents through natural language.
 
@@ -75,10 +74,8 @@ An AI-powered document assistant that enables users to interact with PDF documen
 
 **Tech Stack:** Python, LangChain, LangGraph, ChromaDB, FastAPI, Gemini, Groq.
 
-[🔗 Explore Repository](https://github.com/Jyothi-Sumitra/ai-pdf-asst-v3)
-
-### 02. JOBILLS
-**Multi-Tenant SaaS Invoice & Business Management Platform**
+### 02. JOBILLS 
+**Multi-Tenant SaaS Invoice & Business Management Platform** 🔗[Explore Repository](https://github.com/Jyothi-Sumitra/billora)
 
 A business management platform designed to streamline invoicing, customer accounting and financial operations.
 
@@ -89,19 +86,8 @@ A business management platform designed to streamline invoicing, customer accoun
 
 **Tech Stack:** React, TypeScript, FastAPI, PostgreSQL, SQLAlchemy.
 
-### 03. Multi-Agent Research Assistant
-**Collaborative AI Research System**
-
-An AI-powered research application exploring intelligent agent orchestration and collaborative workflows.
-
-- Multi-agent architecture.
-- LLM-powered research workflows.
-- Prompt engineering and agent coordination.
-
-**Tech Stack:** Python, LangGraph, LangChain, LLMs.
-
-### 04. NOVA
-**AI Voice-Based Calendar Assistant**
+### 03. NOVA
+**AI Voice-Based Calendar Assistant** 🔗[Explore Repository](https://github.com/Jyothi-Sumitra/nova-calendar)
 
 A voice-enabled calendar assistant designed to simplify schedule management through natural language commands.
 
@@ -112,17 +98,6 @@ A voice-enabled calendar assistant designed to simplify schedule management thro
 
 **Tech Stack:** Python, FastAPI, React, Speech Recognition.
 
-### 05. Student Analytics Dashboard
-**Data Analysis & Management Application**
-
-A Python application for managing student records and generating academic performance insights.
-
-- Student record management.
-- Subject-wise performance analysis.
-- Statistical summaries.
-- CSV-based data persistence.
-
-**Tech Stack:** Python, Pandas, NumPy.
 
 ---
 
