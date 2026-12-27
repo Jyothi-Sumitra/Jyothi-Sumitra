@@ -1,4 +1,4 @@
-# Hey, I'm Hayoon! 👋
+# Hey, I'm Jyothi Sumitra! 👋
 
 ### Aspiring AI Engineer | Generative AI | Agentic AI | Full-Stack Development
 
